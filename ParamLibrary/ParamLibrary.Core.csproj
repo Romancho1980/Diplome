@@ -8,10 +8,12 @@
 
   <ItemGroup>
     <Folder Include="DTO\" />
-    <Folder Include="Handlers\GIS\" />
     <Folder Include="Serialization\" />
-    <Folder Include="Extensions\" />
     <Folder Include="Converter\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ParamLibrary.Serialization\ParamLibrary.Serialization.csproj" />
   </ItemGroup>
 
 </Project>

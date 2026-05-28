@@ -1,11 +1,11 @@
-﻿namespace ParamLibrary.Core
+﻿namespace ParamLibrary.Model
 {
     public class ParamValue
     {
         public Guid Id { get; set; }
 
         //JSON 
-        public string JSonValue { get; set; } = string.Empty;
+        public string JsonValue { get; set; } = string.Empty;
 
         //Источник
         public string Source { get; set; } = string.Empty;

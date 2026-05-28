@@ -1,6 +1,6 @@
 ﻿using ConsoleTest01.Entity.TestGeoSystem;
 using Microsoft.EntityFrameworkCore;
-using ParamLibrary.EFCore.Converters;
+using ParamLibrary.Serialization.Extensions;
 
 namespace ConsoleTest01.MyDbContext
 {
@@ -19,20 +19,26 @@ namespace ConsoleTest01.MyDbContext
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
-            modelBuilder.Entity<GeoSystem_01>(entity =>
-            {
-                entity.ToTable("GeoSystems");
+            // Подключаем ParamLibrary для всех сущностей
+            modelBuilder.UseParamLibrary(); // по умолчанию ищет свойство "Params"
 
-                entity.HasKey(x => x.Id);
 
-                entity.Property(x => x.Name)
-                      .IsRequired()
-                      .HasMaxLength(256);
 
-                entity.Property(x => x.Params)
-                      .HasConversion<ParameterCollectionConverter>()
-                      .HasColumnType("nvarchar(max)");
-            });
+
+            //modelBuilder.Entity<GeoSystem_01>(entity =>
+            //{
+            //    entity.ToTable("GeoSystems");
+
+            //    entity.HasKey(x => x.Id);
+
+            //    entity.Property(x => x.Name)
+            //          .IsRequired()
+            //          .HasMaxLength(256);
+
+            //    entity.Property(x => x.Params)
+            //          .HasConversion<ParameterCollectionConverter>()
+            //          .HasColumnType("nvarchar(max)");
+            //});
         }
     }
 }

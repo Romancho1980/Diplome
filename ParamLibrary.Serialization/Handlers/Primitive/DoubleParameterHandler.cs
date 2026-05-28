@@ -1,11 +1,11 @@
 ﻿using ParamLibrary.Interfaces;
 using System.Text.Json;
 
-namespace ParamLibrary.Handlers.Primitive
+namespace ParamLibrary.Serialization.Handlers.Primitive
 {
-    public class IntegerParameterHandler : IParameterHandler
+    public class DoubleParameterHandler : IParameterHandler
     {
-        public string TypeName => "integer";
+        public string TypeName => "double";
 
         public string Serialize(object value)
         {
@@ -14,12 +14,12 @@ namespace ParamLibrary.Handlers.Primitive
 
         public object Deserialize(string json)
         {
-            return JsonSerializer.Deserialize<int>(json)!;
+            return JsonSerializer.Deserialize<double>(json)!;
         }
 
         public bool Validate(object value)
         {
-            return value is int;
+            return value is double;
         }
     }
 }

@@ -1,4 +1,4 @@
-﻿using ParamLibrary.Core;
+﻿using ParamLibrary.Model;
 
 namespace ParamLibrary.ValueObject
 {

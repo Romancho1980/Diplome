@@ -1,6 +1,8 @@
 <Solution>
   <Project Path="ConsoleTest01/ConsoleTest01.csproj" />
+  <Project Path="Demo/Demo.csproj" Id="9798efd1-c9fc-4931-a94d-4189b6a4ed47" />
   <Project Path="ParamLibrary.EFCore/ParamLibrary.EFCore.csproj" />
+  <Project Path="ParamLibrary.Serialization/ParamLibrary.Serialization.csproj" Id="20997efd-788a-4e76-9e25-762c1b542692" />
   <Project Path="ParamLibrary.Tests/ParamLibrary.Tests.csproj" Id="d7ad3a38-a667-49f1-946a-804e58b9bdca" />
-  <Project Path="ParamLibrary/ParamLibrary.csproj" />
+  <Project Path="ParamLibrary/ParamLibrary.Core.csproj" />
 </Solution>

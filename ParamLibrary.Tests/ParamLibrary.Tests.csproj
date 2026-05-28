@@ -16,7 +16,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\ParamLibrary.EFCore\ParamLibrary.EFCore.csproj" />
-    <ProjectReference Include="..\ParamLibrary\ParamLibrary.csproj" />
+    <ProjectReference Include="..\ParamLibrary\ParamLibrary.Core.csproj" />
   </ItemGroup>
 
   <ItemGroup>
