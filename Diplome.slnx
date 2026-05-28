@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ConsoleTest01/ConsoleTest01.csproj" />
+  <Project Path="ParamLibrary.EFCore/ParamLibrary.EFCore.csproj" />
+  <Project Path="ParamLibrary.Tests/ParamLibrary.Tests.csproj" Id="d7ad3a38-a667-49f1-946a-804e58b9bdca" />
+  <Project Path="ParamLibrary/ParamLibrary.csproj" />
+</Solution>
