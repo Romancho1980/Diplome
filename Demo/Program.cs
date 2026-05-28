@@ -6,7 +6,7 @@ using ParamLibrary.Core.Factories;
 using ParamLibrary.Handlers.Custom;
 using ParamLibrary.Interfaces;
 using ParamLibrary.Model;
-using ParamLibrary.Serialization.Extensions;
+using ParamLibrary.ParameterSystem.Extensions;
 using ParamLibrary.ValueObject;
 
 namespace Demo
@@ -163,10 +163,6 @@ namespace Demo
         //Так ты можешь без изменения библиотек добавить новый хендлер..
 
 
-
-
-
-
         static void Main(string[] args)
         {
             var services = new ServiceCollection();
@@ -190,9 +186,6 @@ namespace Demo
 
             //SeedNewData_To_Database(factory);
             ReadDataFromDB(factory);
-
-
-
 
 
 

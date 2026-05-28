@@ -1,8 +1,8 @@
 ﻿using Microsoft.Extensions.DependencyInjection;
 using ParamLibrary.Interfaces;
-using ParamLibrary.Serialization.Handlers.Primitive;
+using ParamLibrary.ParameterSystem.Handlers.Primitive;
 
-namespace ParamLibrary.Serialization.Extensions
+namespace ParamLibrary.ParameterSystem.Extensions
 {
     public static class ServiceCollectionExtensions
     {

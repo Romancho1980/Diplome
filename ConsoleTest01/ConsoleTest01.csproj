@@ -26,7 +26,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\ParamLibrary.EFCore\ParamLibrary.EFCore.csproj" />
-    <ProjectReference Include="..\ParamLibrary.Serialization\ParamLibrary.Serialization.csproj" />
+    <ProjectReference Include="..\ParamLibrary.Serialization\ParamLibrary.ParameterSystem.csproj" />
     <ProjectReference Include="..\ParamLibrary\ParamLibrary.Core.csproj" />
   </ItemGroup>
 

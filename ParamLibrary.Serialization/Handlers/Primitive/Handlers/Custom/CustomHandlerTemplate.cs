@@ -1,4 +1,4 @@
-﻿namespace ParamLibrary.Serialization.Handlers.Primitive.Handlers.Custom
+﻿namespace ParamLibrary.ParameterSystem.Handlers.Primitive.Handlers.Custom
 {
     /// <summary>
     /// Заглушка-напоминание: здесь должны размещаться пользовательские реализации IParameterHandler.

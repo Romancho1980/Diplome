@@ -1,7 +1,7 @@
 ﻿using ParamLibrary.Interfaces;
 using System.Text.Json;
 
-namespace ParamLibrary.Serialization.Handlers.Primitive
+namespace ParamLibrary.ParameterSystem.Handlers.Primitive
 {
     public class DoubleParameterHandler : IParameterHandler
     {
